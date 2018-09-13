@@ -8,6 +8,6 @@ Please contact me to let me know which animal you like and which app does not co
 
 Let's start to play animal puzzle and enjoy our happy time!
 
-Contact me as follow:
+### Contact me as follow:
 Email:animal_puzzle@outlook.com
 
