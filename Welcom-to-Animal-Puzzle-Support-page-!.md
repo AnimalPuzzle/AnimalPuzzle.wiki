@@ -1,5 +1,5 @@
 ## Welcom to animal puzzle!
-This app is designed to test your picture recognition ability!
+This app is designed to test the user's picture recognition, stitching and memory capabilities!
 
 This app contains 3 categories and each category contains 6 animal pictures and each animal picture includes three levels.
 These levels contain four puzzles, six puzzles and nine puzzles.Each of animal's levels is very intersting!
